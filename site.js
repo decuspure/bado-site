@@ -63,20 +63,20 @@ const SETS = [
     {i: 'dikdortgen', x: 46.7, y: 27.7, s: [['Ölçü', '90 × 70 cm'], LED]},
     {i: 'eviye', x: 46.4, y: 52.5, s: [['Hazne', '60 × 30 cm'], ['Derinlik', '12 cm'], ['Gider', 'Gizli'], ['Tezgah', 'Forge · 6 mm']]},
     {i: 'c2-60', x: 51.7, y: 68, s: [...dims(100, 60, 50), ['Kulp', 'Push-open'], ['Kapak', 'DCS-CK ceviz']]}]},
-  {k: 'set4', c: [11.8, 9.6], n: 'Twin', sub: 'DCSN16 lake · bazalı üç çekmece · iki çanak', t: 'Yere basan iki üç çekmeceli modül tek tezgahı paylaşır. Baza kapak renginde, 4 cm geride; kapamalar yere kadar iner. Siyah çubuk kulplar ipek mat lake yüzeyde ince bir çizgi.',
-    fin: [['Kapak', 'DCSN16 lake · ipek mat'], ['Gövde', 'DCSN16 lake'], ['Kulp', 'Çubuk kulp · siyah'], ['Tezgah', 'Picasso · 6 mm'], ['Toplam en', '123,6 cm']], m: [
+  {k: 'set4', c: [11.8, 9.6], n: 'Twin', sub: 'DCSN16 lake · bazalı üç çekmece · iki çanak', t: 'Yere basan iki üç çekmeceli modül tek tezgahı paylaşır. Baza kapak renginde, 4 cm geride; kapamalar yere kadar iner. Kulpsuz çekmeceler, ipek mat lake yüzeyde bir dokunuşla açılır.',
+    fin: [['Kapak', 'DCSN16 lake · ipek mat'], ['Gövde', 'DCSN16 lake'], ['Kulp', 'Push-open'], ['Tezgah', 'Picasso · 6 mm'], ['Toplam en', '123,6 cm']], m: [
     {i: 'yuvarlak', x: 40.1, y: 21.9, s: [['Ölçü', 'Ø 50 cm'], ['Adet', '2'], LED]},
     {i: 'yuvarlak', x: 54.7, y: 21.9, s: [['Ölçü', 'Ø 50 cm'], ['Adet', '2'], LED]},
     {i: 'artis', x: 39.2, y: 51.5, s: [['Ölçü', 'Ø 43 × 13 cm'], ['Renk', 'White Alpin'], ['Adet', '2']]},
     {i: 'artis', x: 55.8, y: 50.4, s: [['Ölçü', 'Ø 43 × 13 cm'], ['Renk', 'White Alpin'], ['Adet', '2']]},
-    {i: 'c3', x: 43.3, y: 68.5, n: 'C3-75', s: [...dims(60, 75, 50), ['Baza', '10 cm, kapak renginde'], ['Kulp', 'Çubuk kulp · siyah']]},
-    {i: 'c3', x: 59.7, y: 68.5, n: 'C3-75', s: [...dims(60, 75, 50), ['Baza', '10 cm, kapak renginde'], ['Kulp', 'Çubuk kulp · siyah']]}]},
-  {k: 'set5', c: [10.6, 6.9], n: 'Smoke', sub: 'DCS-MK105 meşe, oval çıta · Antao 65 · boy dolap', t: 'Oval çıta çerçeveli kapaklar DCS-MK105 meşede derinlik kazanır. Bir metrelik tezgahın ortasında Almond renginde Antao 65. Yanda tek kapaklı boy dolap; içinde istenirse iç çekmeceler.',
-    fin: [['Kapak', 'DCS-MK105 · oval çıta'], ['Gövde', 'DCS-MK105'], ['Kulp', 'Çubuk kulp · siyah'], ['Tezgah', 'Macchia · 6 mm'], ['Toplam en', '157,6 cm']], m: [
+    {i: 'c3', x: 43.3, y: 68.5, n: 'C3-75', s: [...dims(60, 75, 50), ['Baza', '10 cm, kapak renginde'], ['Kulp', 'Push-open']]},
+    {i: 'c3', x: 59.7, y: 68.5, n: 'C3-75', s: [...dims(60, 75, 50), ['Baza', '10 cm, kapak renginde'], ['Kulp', 'Push-open']]}]},
+  {k: 'set5', c: [10.6, 6.9], n: 'Smoke', sub: 'DCS-MK105 meşe, oval çıta · Antao 65 · push-open', t: 'Oval çıta çerçeveli kapaklar DCS-MK105 meşede derinlik kazanır. Bir metrelik tezgahın ortasında Almond renginde Antao 65. Yanda tek kapaklı boy dolap; içinde istenirse iç çekmeceler.',
+    fin: [['Kapak', 'DCS-MK105 · oval çıta'], ['Gövde', 'DCS-MK105'], ['Kulp', 'Push-open'], ['Tezgah', 'Macchia · 6 mm'], ['Toplam en', '157,6 cm']], m: [
     {i: 'organik', x: 41.4, y: 25, s: [['Ölçü', '80 × 79 cm'], LED]},
     {i: 'antao65', x: 38.9, y: 56, s: [['Ölçü', '65 × 40 × 14,6 cm'], ['Renk', 'Almond'], ['Kod', '4A7465AM']]},
-    {i: 'c1-30', x: 43.9, y: 68, s: [...dims(100, 30, 50), ['Kulp', 'Çubuk kulp · siyah'], ['Kapak', 'DCS-MK105 · oval çıta']]},
-    {i: 'b1-k1', x: 65.8, y: 35, s: [...dims(40, 150, 35), ['Kulp', 'Çubuk kulp · siyah'], ['Kapak', 'DCS-MK105 · oval çıta']]}]}
+    {i: 'c1-30', x: 43.9, y: 68, s: [...dims(100, 30, 50), ['Kulp', 'Push-open'], ['Kapak', 'DCS-MK105 · oval çıta']]},
+    {i: 'b1-k1', x: 65.8, y: 35, s: [...dims(40, 150, 35), ['Kulp', 'Push-open'], ['Kapak', 'DCS-MK105 · oval çıta']]}]}
 ];
 const GROUPS = [['tezgah', 'Tezgah altı'], ['boy', 'Boy dolap'], ['ust', 'Üst modül'], ['lavabo', 'Lavabo'], ['ayna', 'Ayna']];
 const ANTAO = [['White Alpin', '#f2f2ef'], ['Stone White', '#e2dfd8'], ['Almond', '#c2b19c'], ['Morning Green', '#9da690'], ['Pure Black', '#28282b']];
@@ -166,7 +166,7 @@ function koleksiyon() {
   <section class="wrap sec ctr" style="padding-bottom:64px"><p class="lead">Tezgah altı, boy ve üst modüller yan yana dizilir; genişlik 5 cm adımla seçilir. Üstüne çanak ya da tezgahla tek parça porselen eviye, LED'li ayna.</p></section>
   <section class="wrap" style="padding-bottom:150px"><div class="gf" role="group" aria-label="Süz"><button type="button" aria-pressed="true" data-f="">Tümü</button>${GROUPS.map(([k, n]) => `<button type="button" aria-pressed="false" data-f="${k}">${n}</button>`).join('')}</div>
     <div class="grid" id="grid">${ITEMS.map(card).join('')}</div></section>
-  <section class="inv"><div class="wrap sec"><div class="duo"><div class="im">${im('canak_hero', 'Lake modül üzerinde Antao çanak ve batarya', 'style="aspect-ratio:auto"')}</div><div class="tx"><p class="eb">Lavabo</p><h2 class="h2">Çanak kenarı yerden 90 cm.</h2><p class="sub">Villeroy &amp; Boch · tezgah üstü</p><p class="lead" style="margin-top:28px">Çanaklar tezgahın üstüne oturur; tezgah yüksekliği çanağa göre ayarlanır, kenar her zaman rahat kullanım yüksekliğinde kalır.</p></div></div></div></section>
+  <section class="inv"><div class="wrap sec"><div class="duo"><div class="im">${im('canak_hero', 'Tezgah üstü çanak lavabo ve duvar bataryası', 'style="aspect-ratio:auto"')}</div><div class="tx"><p class="eb">Lavabo</p><h2 class="h2">Çanak kenarı yerden 90 cm.</h2><p class="sub">Villeroy &amp; Boch · tezgah üstü</p><p class="lead" style="margin-top:28px">Çanaklar tezgahın üstüne oturur; tezgah yüksekliği çanağa göre ayarlanır, kenar her zaman rahat kullanım yüksekliğinde kalır.</p></div></div></div></section>
   <dialog class="dlg" id="dlg" aria-label="Ayrıntı"></dialog>`;
 }
 
@@ -208,7 +208,7 @@ function tasarla() {
 }
 
 function bado() {
-  const steps = [['Plaka kesimi', 'Plakalar ölçüye göre, su yönü korunarak kesilir.'], ['Bantlama', 'Kenarlar aynı malzemenin bandıyla kapanır.'], ['CNC işleme', 'Gola kertikleri, elcik oymaları, menteşe yuvaları.'], ['Boya hattı', 'Lake kapaklar iki yüzden astar ve boya katlarıyla.'], ['Montaj ve paketleme', 'Donanım takılır, her modül ayrı paketlenir.']];
+  const steps = [['Plaka kesimi', 'Plakalar ölçüye göre, su yönü korunarak kesilir.'], ['Bantlama', 'Kenarlar aynı malzemenin bandıyla kapanır.'], ['Toplama alanı', 'Parçalar siparişe göre bir araya getirilir; her modülün parçaları ve donanımı eksiksiz toplanır.'], ['Boya hattı', 'Lake kapaklar iki yüzden astar ve boya katlarıyla.'], ['Montaj ve paketleme', 'Donanım takılır, her modül ayrı paketlenir.']];
   return hero([['proje_2', 'Uygulanmış bado banyosu: porselen tezgah, çanak lavabo, LED\'li yuvarlak ayna', '50% 62%']], 'bado', 'Atölyeden<br>evinize.', 'Decus\'un banyo markası') + `
   <section class="wrap sec"><div class="duo"><div class="tx"><p class="eb">Hikâyemiz</p><h2 class="h2">Aynı atölye, aynı özen.</h2>
     <p class="lead" style="margin:28px 0 20px">bado, Decus'un banyo markası. 1987'den bu yana yaşam alanlarına eşlik eden Decus'un deneyimi, bado ile kendi banyo üretimine dönüşüyor.</p>
